@@ -1,1 +1,1 @@
-The intent is agreed: `docs/intent.md`. There is no spec, plan or code yet.
+The intent is agreed: `docs/intent.md`. The spec is agreed: `docs/spec.md`. There are no mockups, plan or code yet.

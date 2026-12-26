@@ -72,6 +72,6 @@ Correct and reliable comes first: the figures always match the data, and no chan
 
 ## Open questions
 
-- For the spec to settle: what happens to the close date when a won or lost deal is reopened, and how the sales funnel counts deals that were lost.
+- Settled in `docs/spec.md`: a reopened deal gets back the expected close date it had before it closed, and the sales funnel counts a lost deal in every stage up to the last open one it was in.
 - Sign-in, several people sharing the same data, and a record of who did what are for a later intent.
 - Making Accountable available to people beyond the computer it runs on is for later too.
